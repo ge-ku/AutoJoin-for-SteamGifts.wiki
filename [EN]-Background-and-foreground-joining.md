@@ -17,3 +17,6 @@ When on steamgifts.com, the extension will process many things:
 ### Cool beans. What now?
 
 You should be able to know whether you're interested in background or foreground autojoining. We made wiki pages for each of these possibilities :)
+
+* [Background Joining](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-autojoin)
+* [Foreground Joining](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Foreground-autojoin)
