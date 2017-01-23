@@ -31,3 +31,5 @@ chrome.storage.sync.set and chrome.storage.sync.get are here to help us with tha
 ### Is that everything?
 
 Yes. Thats's it, easy enough, eh 👍 
+
+[Next Chapter](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-and-foreground-joining)
