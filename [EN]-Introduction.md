@@ -5,9 +5,9 @@ Ready? Set? Go!
 
 ## Summary
 
-1. A basic chrome extension
-2. Background and Foreground Autojoion
-3. Background autojoin
+1. [A basic chrome extension](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Basic-Chrome-Extension)
+2. [Background and foreground Autojoin](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-and-foreground-joining)
+3. [Background autojoin](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-autojoin)
 4. Foreground autojoin
 
 TODO: add link to pages
