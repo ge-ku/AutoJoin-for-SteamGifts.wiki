@@ -24,6 +24,10 @@ Official doc:
 
 Extensions use JavaScript, which allows the use of jquery.js. When you're visiting a page that "triggers" the extension, the associated resources will be injected on the page. See the content_scripts on the manifest, or [read this](https://developer.chrome.com/extensions/content_scripts).
 
+### How do you store settings within the extension?
+
+chrome.storage.sync.set and chrome.storage.sync.get are here to help us with that. They kinda work like .ini files. Settings are stored with a key and a value. Values can be stored with different variable types.
+
 ### Is that everything?
 
 Yes. Thats's it, easy enough, eh 👍 
