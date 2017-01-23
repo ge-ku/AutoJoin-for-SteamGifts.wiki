@@ -10,7 +10,7 @@ Go to chrome://extensions and enable developer mode. Drag and drop your extensio
 
 ### How does chrome recognize an extension?
 
-Every extension has file named manifest.json. For short, it holds:
+Every extension has file named manifest.json in its root folder. For short, it holds:
 * The extension ID (called key)
 * The extension's name, description, and icons
 * The extension's permissions
@@ -26,7 +26,7 @@ Extensions use JavaScript, which allows the use of jquery.js. When you're visiti
 
 ### How do you store settings within the extension?
 
-chrome.storage.sync.set and chrome.storage.sync.get are here to help us with that. They kinda work like .ini files. Settings are stored with a key and a value. Values can be stored with different variable types.
+chrome.storage.sync.set and chrome.storage.sync.get are here to help us with that. They kindof work like .ini files. Settings are stored with a key and a value. Values can be stored with different variable types.
 
 ### Is that everything?
 
