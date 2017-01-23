@@ -1,0 +1,1 @@
+It starts with autoentry.js. I'll continue this wiki asap, I promise.
