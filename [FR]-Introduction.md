@@ -6,10 +6,7 @@ C'est parti :)
 
 ## Sommaire
 
-1. [Une extension chrome minimale](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Basic-Chrome-Extension)
-2. [Autojoin en premier et arrière plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-and-foreground-joining)
-3. [Autojoin en arrière plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-autojoin)
-4. [Autojoin au premier plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Foreground-autojoin)
-
-
-TODO MAJ des liens
+1. [Une extension chrome minimale](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Une-extension-chrome-minimale)
+2. [Autojoin en premier et arrière plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Autojoin-en-arri%C3%A8re-et-premier-plan)
+3. [Autojoin en arrière plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Autojoin-en-arri%C3%A8re-plan)
+4. [Autojoin au premier plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Autojoin-au-premier-plan)
