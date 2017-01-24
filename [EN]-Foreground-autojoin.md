@@ -1,4 +1,4 @@
-It starts with autoentry.js. Everything tin this file is pretty self explanatory. The code entry point is $(document).ready near the beginning of the page.
+It starts with autoentry.js. Everything in this file is pretty self explanatory. The code entry point is $(document).ready near the beginning of the page.
 
 ### Join buttons next to giveaways
 
@@ -19,4 +19,6 @@ Ctrl+F `fireautojoin`
 
 ### Autojoin button and cog icon
 
-Ctrl+F `value="Join"`
+Ctrl+F `"autojoin"`
+
+Thanks for following this small wiki, and I hope it helped you decide which file to open first 😉 
