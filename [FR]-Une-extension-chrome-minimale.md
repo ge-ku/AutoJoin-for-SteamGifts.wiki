@@ -33,4 +33,4 @@ Ces valeurs peuvent avoir un type de variable quelconque (string, int, bool..).
 
 Oui! Alors, c'était pas trop dur :p
 
-[Prochaine partie](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-and-foreground-joining)
+[Prochaine partie](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Autojoin-en-arri%C3%A8re-et-premier-plan)
