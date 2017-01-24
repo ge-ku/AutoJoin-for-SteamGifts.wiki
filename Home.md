@@ -2,7 +2,7 @@
 
 ### What is Autojoin for SteamGifts?
 
-Autojoin for SteamGifts is a browser extension for Google Chrome that allows you to automatically enter giveaways on the site https://steamgifts.com . For more information, please refer to the Readme in the git repository. (TODO: create a readme)
+Autojoin for SteamGifts is a browser extension for Google Chrome that allows you to automatically enter giveaways on the site https://steamgifts.com . For more information, please refer to the Readme in the git repository.
 
 ### I want to contribute to the project, where should I start?
 
