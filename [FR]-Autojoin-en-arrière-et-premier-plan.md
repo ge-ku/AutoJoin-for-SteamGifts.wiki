@@ -17,5 +17,5 @@ Lorsque vous êtes sur steamgifts.com, l'extension prend en charge plusieur chos
 
 Maintenant vous devriez savoir s'il faut s'intéresser au background ou foreground. Ça tombe bien, dans les deux cas une page du wiki existe dans les deux cas 👍 
 
-* [Arrière plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-autojoin)
-* [Premier plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Foreground-autojoin)
+* [Arrière plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Autojoin-en-arri%C3%A8re-plan)
+* [Premier plan](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Autojoin-au-premier-plan)
