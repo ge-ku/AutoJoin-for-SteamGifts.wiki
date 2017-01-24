@@ -9,10 +9,10 @@ The only file that takes care of this task is backgroundpage.js.
 
 ### Autojoin in foreground
 
-When on steamgifts.com, the extension will process many things:
+When on steamgifts.com, the extension will process many things, including:
 - It will add the autojoin button, and the cog icon
 - It will add the "Join" buttons next to every giveaway, as well as the probability to win
-- It will append settings.html in the page
+- It will add the settings overlay
 
 ### Cool beans. What now?
 
