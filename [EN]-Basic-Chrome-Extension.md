@@ -22,7 +22,7 @@ Official doc:
 
 ### What languages are used, and what are the differencces with "classic" js?
 
-Extensions use JavaScript, which allows the use of jquery.js. When you're visiting a page that "triggers" the extension, the associated resources will be injected on the page. See the content_scripts on the manifest, or [read this](https://developer.chrome.com/extensions/content_scripts).
+Extensions use JavaScript, which allows the use of jquery.js. When you're visiting a page that "triggers" the extension, the associated resources defined in the manifest will be injected on the page. See the content_scripts on the manifest, or [read this](https://developer.chrome.com/extensions/content_scripts).
 
 ### How do you store settings within the extension?
 
