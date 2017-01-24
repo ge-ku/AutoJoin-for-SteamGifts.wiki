@@ -18,7 +18,7 @@ Exactly. This function will call another one, that will call another one, that w
 
 1. **checkVersionAndFormat()** Self Explanatory. Checks version and makes sure to load default settings if something goes wrong.
 2. **loadsettings()** Stores all the settings in an object called settings
-3. **settingsloaded()** Fortunately, this functions has comments. It mainly loads pages and checks for won gifts.
+3. **settingsloaded()** This function is well commented. It mainly loads pages and checks for won gifts.
 4. **scanpage(wholeHTMLPage)** All giveaways that must be entered are pushed in an array called "arr"
 5. **pagesloaded()** This function is called once all pages have been parsed. This sends the requests to steamgifts
 
