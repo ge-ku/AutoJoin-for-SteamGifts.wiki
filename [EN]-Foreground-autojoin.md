@@ -2,7 +2,7 @@ It starts with autoentry.js. Everything in this file is pretty self explanatory.
 
 ### Join buttons next to giveaways
 
-Ctrl+F `value="Join"` will take you to this part.
+Ctrl+F `value = 'Join'` will take you to this part.
 
 ### Settings overlay
 
@@ -19,6 +19,6 @@ Ctrl+F `fireautojoin`
 
 ### Autojoin button and cog icon
 
-Ctrl+F `"autojoin"`
+Ctrl+F `'AutoJoin'`
 
 Thanks for following this small wiki, and I hope it helped you decide which file to open first 😉 
