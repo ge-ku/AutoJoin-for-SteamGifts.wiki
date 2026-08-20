@@ -6,9 +6,13 @@ Autojoin for SteamGifts is a browser extension for Google Chrome that allows you
 
 ### I want to contribute to the project, where should I start?
 
-The english wiki is the most updated wiki for this project. However, I will also make it available in french, and I encourage every contributor to translate every resource as much as they can. The first page you should start reading is the page called "Introduction" in your language.
+You've been using Autojoin for SteamGifts for years, yet the feature you're dying to see has yet to be implemented. Don't worry, this wiki page is here to help you understand how a basic chrome extension works, and how this extension has been created. The main aim of this wiki is before all to tell you what part of the code is where.
 
-Fun fact! 52% of the WorldWide Web is in english, whereas 25% of the total population understands this language.
+In this wiki, we will assume you know the basics of HTML, CSS, JavaScript, and jQuery. This wiki will be made of multiple pages that will help you find the information you need. 
 
-* [[EN] Introduction](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Introduction)
-* [[FR] Introduction](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BFR%5D-Introduction)
+## Summary
+
+1. [A basic chrome extension](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Basic-Chrome-Extension)
+2. [Background and foreground Autojoin](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-and-foreground-joining)
+3. [Background autojoin](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Background-autojoin)
+4. [Foreground autojoin](https://github.com/ge-ku/AutoJoin-for-SteamGifts/wiki/%5BEN%5D-Foreground-autojoin)
